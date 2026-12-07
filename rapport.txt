@@ -1,1 +1,8 @@
 Analyse biologique --version 1
+Resultat : le poids moyen des individus a ete calcul.
+Somme des poids : 383 Kg
+Poids moyen : 63,83 Kg
+Poids minimum : 52 Kg
+Poids minimum : 52 Kg
+Poids maximum : 75 Kg
+Ecart-type = 7,90 Kg
