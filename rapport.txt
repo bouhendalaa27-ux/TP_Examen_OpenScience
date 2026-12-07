@@ -1,7 +1,1 @@
-Analyse biologique -- version 1
-Resultat : le poids moyen des individus a ete calcule
-somme des poides = 383 Kg
-poids moyen = 63,83 Kg >> rapport.txt
-
-echo ecart-tupe = 7,90 Kg
-Ecart-type = 7,90 Kg
+Analyse biologique --version 1
